@@ -20,7 +20,14 @@ As long as the objects you want to raid are inherited from the `BaseBuildingBase
 ## Json Explanation
 | Setting | Explanation |
 | --- | --- |
-
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 |  |  |
 
 * `CreateLogs = [0 or 1]` Should logs be created?
