@@ -17,5 +17,17 @@ If there are no special entries listed the classname can be used for basic funct
 The breachingcharge mod mainly consists of old code that needs to be rewritten at some point, a lot of the functionality is very specific and not easily generalizable (e.g., the extra code required to fully support custom objects).
 As long as the objects you want to raid are inherited from the `BaseBuildingBase` class, it might be a better idea to use the [MoreExplosives mod](https://github.com/PhilippVidal/MoreExplosives) instead. 
 
+## Json Explanation
+| Setting | Explanation |
+| --- | --- |
+
+|  |  |
+
+* `CreateLogs = [0 or 1]` Should logs be created?
+
+* `EnableExperimentalPlacing = [0 or 1]` and `ExperimentalPlacingRaycastDistance = [float]` Should be set to 1 for most people, it's a different (better) way for the mod to figure out where to place the charges on the object the player is aiming at. 
+
+``
+
 
 
