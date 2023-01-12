@@ -19,7 +19,6 @@
 | Gunpowder | Charcoalpowder + Sulfurpowder |
 | Explosive | 5x Gunpowder + Burlap Sack |
 | Breachingcharge | Explosive + Radio |
-
 |  C4 Sticks | 2x Single Stick of C4 + Duct Tape |
 | C4 without wiring | Detonator + C4 Sticks |
 | Heavy Breachingcharge | C4 with no wiring + Electronic Repair Kit |
