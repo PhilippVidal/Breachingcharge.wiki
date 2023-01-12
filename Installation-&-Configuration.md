@@ -20,21 +20,51 @@ As long as the objects you want to raid are inherited from the `BaseBuildingBase
 ## Json Explanation
 | Setting | Explanation |
 | --- | --- |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
-|  |  |
+| `CreateLogs = [bool]` | Should logs be created? |
+| `EnableExperimentalPlacing = [bool]` and `ExperimentalPlacingRaycastDistance = [float]` | Should be set to 1 for most people, it's a different (better) way for the mod to figure out where to place the charges on the object the player is aiming at. |
+### Charge Settings
+These settings are used for each different charge type.
+| Setting | Explanation |
+| --- | --- |
+| `Classname = [string]` | Classname of the charge these settings apply to |
+| `DamageToObjects = [integer]` | How much damage is dealt to objects hit by this charge? |
+| `DamageToDestroyableObjectsRadius = [float]` | How big is the radius (in meters) in which objects that can be destroyed by this charge type can be hit? |
+| `VerticalDistanceModeObjects = [integer]` | Selected mode for vertical distance checks, 0 = No vertical distance checks, 1 = distance from charge, 2 = distance from charge target, 3 = checks both distances |
+| `MaxVerticalDistanceObjects = [float]` | What is the maximum vertical distance an object can have to still be hit by the explosion? |
+| `MaxDamageToPlayers = [float] ` | What is the maximum damage dealt to players? |
+| `MinDamageToPlayers = [float]` | What is the minimum damage dealt to players? |
+| `DamageToPlayersRadius = [float]` | In what range can players be hit by the explosion? |
+| `MaxDamageToPlayersRadius = [float]` | In what range will the maximum damage be dealt to players? |
+| `MaxVerticalDistancePlayers = [float]` | Same as for objects above |
+| `OnlyDestroyLocks = [bool]` | Should this charge only be able to destroy locks? |
+| `DeleteObjectsDirectly = [bool]` | Should this charge just delete objects completely? |
+| `DestroyLocksFirst = [bool]` | Should this charge delete locks first and only damage objects directly when there is no lock present? |
+| `ToolDamageOnDefuse = [float]` | Damage dealt to tools used to defuse this charge |
+| `DestroyOtherCharges = [bool]` | Delete other charges in the radius when this charge blows up |
+| `AutomaticallyArm = [bool]` | Automatically arm the charge when placing is finished |
+| `TimeToPlant = [float]` | Seconds to plant |
+| `TimeToExplode = [float]` | Seconds to explode once armed |
+| `TimeToDefuse = [float]` | Seconds to defuse while active |
+| `LightBrightness = [float]` | Brightness of the attached light |
+| `LightRadius = [float]` | Radius of the attached light |
+| `LightColorStart = [float3], LightColorHalfway = [float3], LightColorEnd = [float3]` | Lightcolors at different points during the timer countdown |
+| `BeepingSoundSet = [string]` | Soundset for beeping |
+| `ExplosionSoundSet = [string]` | Soundset for explosion |
+| `DefuseTools = [string array]` | Tools that can be used to defuse the charge (use `Unarmed` for no tool) |
 
-* `CreateLogs = [0 or 1]` Should logs be created?
+## Object Tiers/Categories
+Tiers are essentially just categories that can be assigned to an object entry and hold the health value and accepted charge types for easier editing.
+| Setting | Explanation |
+| --- | --- |
+| `Name = [string]` | Name of the Tier/Category |
+| `Health = [integer]` | How much health does an object of this category have? |
+| `AcceptedChargeTypes = [string array]` | What charges can be placed on objects of this category? |
 
-* `EnableExperimentalPlacing = [0 or 1]` and `ExperimentalPlacingRaycastDistance = [float]` Should be set to 1 for most people, it's a different (better) way for the mod to figure out where to place the charges on the object the player is aiming at. 
+## Destroyable Objects
 
-``
+
+
+
 
 
 
