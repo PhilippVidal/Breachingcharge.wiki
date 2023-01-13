@@ -64,18 +64,18 @@ Tiers are essentially just categories that can be assigned to an object entry an
 Entries in this section define which objects are raidable with the breachingcharges. 
 Each entry must have a Tier/Category assigned to it from which it retrieves its values.
 For a few mods special entries are needed, if the mod is not directly supported the classname of the object can be used as an entry instead. 
-The special entries for supported mods can be found in the `Templates` folder. These entries refer to the current building state of the object, _not the specific parts of the object themselves!_
-Generally speaking, the name scheme for these entries is `Classname` followed by identifiers for the parts that are curently build on this object.
+The special entries for supported mods can be found in the `Templates` folder. These entries refer to the current building state of the object, __not the specific parts of the object themselves!__
+Generally speaking, the naming scheme for these entries is `Classname` followed by identifiers for the parts that are curently build on this object.
 For example the entries for a big door from the BBP mod (Classname `BBP_BDoor`) are the following:
 ```json
 "BBP_BDoor_Frame",         //Just the frame is build 
 "BBP_BDoor_Frame_Door_T1", //The Frame and a Tier1 door is build
 "BBP_BDoor_Frame_Door_T2", //Frame + T2 door
 "BBP_BDoor_Frame_Door_T3", //Frame + T3 door
-"BBP_BDoor_T1",            //Tier 1 wall part is build, no door though
-"BBP_BDoor_T1_Door_T1",    //Tier 1 wall part is build and a Tier 1 door
-"BBP_BDoor_T1_Door_T2",    //Tier 1 wall part + Tier 2 door
-"BBP_BDoor_T1_Door_T3",    //Tier 1 wall part + Tier 3 door
+"BBP_BDoor_T1",            //Tier1 wall part is build, no door though
+"BBP_BDoor_T1_Door_T1",    //T1 wall part is build and a Tier1 door
+"BBP_BDoor_T1_Door_T2",    //T1 wall part + T2 door
+"BBP_BDoor_T1_Door_T3",    //T1 wall part + T3 door
 "BBP_BDoor_T2",
 "BBP_BDoor_T2_Door_T1",
 "BBP_BDoor_T2_Door_T2",
