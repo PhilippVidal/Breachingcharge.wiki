@@ -28,3 +28,140 @@ If you are using the codelock mod you will also need this [compatibility mod](ht
 |  C4 Sticks | 2x Single Stick of C4 + Duct Tape |
 | C4 without wiring | Detonator + C4 Sticks |
 | Heavy Breachingcharge | C4 with no wiring + Electronic Repair Kit |
+
+# Types Template 
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<types>
+	<type name="HDSN_BreachingCharge">
+		<nominal></nominal>
+		<lifetime></lifetime>
+		<restock></restock>
+		<min></min>
+		<quantmin></quantmin>
+		<quantmax></quantmax>
+		<cost></cost>
+		<flags count_in_cargo="1" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name=""/>
+		<usage name=""/>
+		<value name=""/>
+	</type>
+	<type name="HDSN_BreachingChargeHeavy">
+		<nominal></nominal>
+		<lifetime></lifetime>
+		<restock></restock>
+		<min></min>
+		<quantmin></quantmin>
+		<quantmax></quantmax>
+		<cost></cost>
+		<flags count_in_cargo="1" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name=""/>
+		<usage name=""/>
+		<value name=""/>
+	</type>
+	<type name="HDSN_Explosive">
+		<nominal></nominal>
+		<lifetime></lifetime>
+		<restock></restock>
+		<min></min>
+		<quantmin></quantmin>
+		<quantmax></quantmax>
+		<cost></cost>
+		<flags count_in_cargo="1" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name=""/>
+		<usage name=""/>
+		<value name=""/>
+	</type>
+	<type name="HDSN_Charcoal">
+		<nominal></nominal>
+		<lifetime></lifetime>
+		<restock></restock>
+		<min></min>
+		<quantmin></quantmin>
+		<quantmax></quantmax>
+		<cost></cost>
+		<flags count_in_cargo="1" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name=""/>
+		<usage name=""/>
+		<value name=""/>
+	</type>
+	<type name="HDSN_Sulfur">
+		<nominal></nominal>
+		<lifetime></lifetime>
+		<restock></restock>
+		<min></min>
+		<quantmin></quantmin>
+		<quantmax></quantmax>
+		<cost></cost>
+		<flags count_in_cargo="1" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name=""/>
+		<usage name=""/>
+		<value name=""/>
+	</type>
+	<type name="HDSN_Gunpowder">
+		<nominal></nominal>
+		<lifetime></lifetime>
+		<restock></restock>
+		<min></min>
+		<quantmin></quantmin>
+		<quantmax></quantmax>
+		<cost></cost>
+		<flags count_in_cargo="1" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name=""/>
+		<usage name=""/>
+		<value name=""/>
+	</type>
+	<type name="HDSN_Detonator">
+		<nominal></nominal>
+		<lifetime></lifetime>
+		<restock></restock>
+		<min></min>
+		<quantmin></quantmin>
+		<quantmax></quantmax>
+		<cost></cost>
+		<flags count_in_cargo="1" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name=""/>
+		<usage name=""/>
+		<value name=""/>
+	</type>
+	<type name="HDSN_C4Sticks">
+		<nominal></nominal>
+		<lifetime></lifetime>
+		<restock></restock>
+		<min></min>
+		<quantmin></quantmin>
+		<quantmax></quantmax>
+		<cost></cost>
+		<flags count_in_cargo="1" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name=""/>
+		<usage name=""/>
+		<value name=""/>
+	</type>
+	<type name="HDSN_C4NoWiring">
+		<nominal></nominal>
+		<lifetime></lifetime>
+		<restock></restock>
+		<min></min>
+		<quantmin></quantmin>
+		<quantmax></quantmax>
+		<cost></cost>
+		<flags count_in_cargo="1" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name=""/>
+		<usage name=""/>
+		<value name=""/>
+	</type>
+	<type name="HDSN_C4Stick">
+		<nominal></nominal>
+		<lifetime></lifetime>
+		<restock></restock>
+		<min></min>
+		<quantmin></quantmin>
+		<quantmax></quantmax>
+		<cost></cost>
+		<flags count_in_cargo="1" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name=""/>
+		<usage name=""/>
+		<value name=""/>
+	</type>
+</types>
+```
