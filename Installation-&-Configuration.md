@@ -85,6 +85,27 @@ For example the entries for a big door from the BBP mod (Classname `BBP_BDoor`) 
 "BBP_BDoor_T3_Door_T2",
 "BBP_BDoor_T3_Door_T3"
 ```
+
+Here are some screenshots of a few different entries as reference: 
+
+`BBP_BDoor_Frame`  
+![BBP_BDoor_Frame](https://user-images.githubusercontent.com/56507722/212569328-ea51ddb0-184d-4d95-84a3-3a8bf13fc6f4.jpg)
+
+`BBP_BDoor_Frame_Door_T1`  
+![BBP_BDoor_Frame_Door_T1](https://user-images.githubusercontent.com/56507722/212569343-2b087668-5562-427e-bad7-72ddc8bb55af.jpg)
+
+`BBP_BDoor_T1`  
+![BBP_BDoor_T1](https://user-images.githubusercontent.com/56507722/212569357-0f4fe490-a6c0-4b07-aea5-6f59ef273a12.jpg)
+
+`BBP_BDoor_T2_Door_T1`  
+![BBP_BDoor_T2_Door_T1](https://user-images.githubusercontent.com/56507722/212569362-fa633dd7-01bf-4d0c-b165-cb70390986a3.jpg)
+
+`BBP_BDoor_T2_Door_T2`  
+![BBP_BDoor_T2_Door_T2](https://user-images.githubusercontent.com/56507722/212569368-e28fc7cc-adbc-4707-a594-d2dcb0324a77.jpg)
+
+
+
+
 If you want to make a new type compatible with this system you have to add the different states in the code (this can be done by modding the class `HDSN_DestructionManager` and overriding the `GetWallType` function)
 
 
