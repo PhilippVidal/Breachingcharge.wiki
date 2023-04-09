@@ -5,6 +5,12 @@ In order to make it fully compatible with the Expansion mod you will need this [
 
 If you are using the codelock mod you will also need this [compatibility mod](https://steamcommunity.com/sharedfiles/filedetails/?id=2464098674).
 
+# Important notes
+* The config entries refer to the object's building states, not the individual building parts, see [Destroyable Objects](https://github.com/PhilippVidal/Breachingcharge/wiki/Installation-&-Configuration#destroyable-objects)
+* If you have problems with the explosives being used like a tool (e.g., hammer or hatchets/axes) and your character is hitting the wall instead of placing the charge, check out the [FAQ](https://github.com/PhilippVidal/Breachingcharge/wiki/FAQ#why-can-i-use-a-charge-as-a-hammeraxe-to-destroy-a-wall)
+* Please do not add me on discord or steam if you have a problem with the mod, instead join the mod's [discord](https://discord.com/invite/ZC7NsZ9) and ask for help in the appropriate channel
+
+
 # Classnames 
 | Classname | Item |
 | --- | --- |
