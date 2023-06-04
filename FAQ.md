@@ -28,4 +28,5 @@ Yes, you can find them in the mod's folder in your server's profile directory, t
 
 
 ### How do I disable the vanilla dayz damage, so base building objects can only be raided through breaching charges? ###
-You can enable the `disableBaseDamage` option in your server's [serverdz.cfg](https://community.bistudio.com/wiki/DayZ:Server_Configuration) file. The breaching charges do not use dayz's damage system so they will not be affected. 
+You can enable the `disableBaseDamage` option in your server's [serverdz.cfg](https://community.bistudio.com/wiki/DayZ:Server_Configuration) file. The breaching charges do not use dayz's damage system so they will not be affected.
+If you want to disable the vanilla damage in a more targeted way (e.g., only for shooting base building objects) you can override the `BaseBuildingBase::EEOnDamageCalculated` function.  
