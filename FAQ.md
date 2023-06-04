@@ -25,3 +25,7 @@ To be able to set specific health levels for objects depending on which parts ar
 
 ### Does this mod log in-game events for raids? 
 Yes, you can find them in the mod's folder in your server's profile directory, there should be a log folder with logs for placing, arming, defusing and exploding a charge.
+
+
+### How do I disable the vanilla dayz damage, so base building objects can only be raided through breaching charges? ###
+You can enable the `disableBaseDamage` option in your server's [serverdz.cfg](https://community.bistudio.com/wiki/DayZ:Server_Configuration) file. The breaching charges do not use dayz's damage system so they will not be affected. 
