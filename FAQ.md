@@ -1,7 +1,7 @@
 ### Can I repack this mod? 
 No, repacking, modifying and re-uploading is not allowed.
 
-### Why can't I place the charges on any walls? 
+### Why can't I place the charges on any objects? 
 You probably have some issue in the json file of the mod or the entries for the objects you are trying to place the charge on are missing. Try running it through a json validator, double-check if you have set any weird values, if the name is correct (`breachingcharge.json`) and if it is located in the right folder (`YourServerPofile/BreachingCharge/`)
 
 ### Why can I use a charge as a hammer/axe to destroy a wall? 
